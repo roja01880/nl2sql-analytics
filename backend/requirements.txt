@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+sqlglot
+python-dotenv
+pytest
+google-genai
+psycopg2-binary
