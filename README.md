@@ -27,8 +27,8 @@ Python, FastAPI, SQLAlchemy, sqlglot, Google Gemini API, SQLite (configurable), 
 You need Python 3.10+ and a [Gemini API key](https://aistudio.google.com).
 
 ```bash
-git clone <your-repo-url>
-cd nl2sql/backend
+git clone https://github.com/roja01880/nl2sql-analytics.git
+cd nl2sql-analytics/backend
 
 python -m venv venv
 venv\Scripts\activate          # Windows
