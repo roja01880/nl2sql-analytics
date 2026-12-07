@@ -122,7 +122,7 @@ Gemini is not deterministic, so scores move by a question or two between runs.
 - **A defined way to decline.** Instead of letting the model write a refusal sentence and failing to parse it, the prompt gives it one word (`UNANSWERABLE`) that the backend turns into a clean message.
 - **Retry only database errors.** A SQL error is a model mistake worth fixing. An unsafe query is a policy violation and is rejected immediately.
 - **Score on results, not SQL text.** Equivalent queries can look completely different.
-- **Only the schema and the question are sent to the model**, never query results. Table and column names are still shared with the LLM provider.
+- **Only the schema and the question are sent to the model**, plus the failing SQL and database error message when a retry is needed. Query results are never sent. Table and column names are still shared with the LLM provider
 - **The database is configurable.** `DATABASE_URL` selects the database and the SQL dialect used for validation and prompting.
 
 ## Limitations
