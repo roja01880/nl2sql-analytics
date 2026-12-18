@@ -143,7 +143,7 @@ Gemini is not deterministic, so scores move by a question or two between runs.
 - Table filtering and column descriptions for large schemas
 - Query history, authentication, and an audit log
 - Ask a clarifying question when the request is ambiguous
-Suggestions and bug reports are welcome in the [Issues](https://github.com/roja01880/nl2sql-analytics/issues) tab.
+
 
 ## Project structure
 
