@@ -137,6 +137,7 @@ Gemini is not deterministic, so scores move by a question or two between runs.
 
 ## Roadmap
 
+- Test against Postgres and deploy with a hosted database ([tracked in an issue](https://github.com/roja01880/nl2sql-analytics/issues))
 - Test against Postgres and deploy with a hosted database
 - Add harder evaluation questions (multi-table joins, percentages, top-N per group, vague wording)
 - Table filtering and column descriptions for large schemas
