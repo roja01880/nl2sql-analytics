@@ -6,6 +6,8 @@ Ask questions about a database in plain English and get back the generated SQL, 
 
 ![Out-of-scope questions are declined](docs/decline.png)
 
+**Status:** working local demo. PostgreSQL testing and deployment are in progress.
+
 The demo database is [Chinook](https://github.com/lerocha/chinook-database), a sample music store (artists, albums, tracks, customers, invoices). The interesting part of the project is not calling an LLM. It is making the output **safe and reliable**: the model's SQL is never trusted, it is validated, run on a read-only connection, and corrected when it fails.
 
 ## What it does
