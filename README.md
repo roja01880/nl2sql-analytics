@@ -125,7 +125,7 @@ Gemini is not deterministic, so scores move by a question or two between runs.
 - **Retry only database errors.** A SQL error is a model mistake worth fixing. An unsafe query is a policy violation and is rejected immediately.
 - **Score on results, not SQL text.** Equivalent queries can look completely different.
 - **Only the schema and the question are sent to the model**, plus the failing SQL and database error message when a retry is needed. Query results are never sent. Table and column names are still shared with the LLM provider
-- **The database is configurable.** `sqlite:///data/chinook.db` selects the database and the SQL dialect used for validation and prompting.
+- **The database is configurable.** sqlite:///data/chinook.db selects the database and the SQL dialect used for validation and prompting.
 
 ## Limitations
 
